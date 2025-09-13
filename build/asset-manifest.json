@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.437d6f85.css",
+    "main.js": "/static/js/main.700b185c.js",
+    "static/js/453.aea940fa.chunk.js": "/static/js/453.aea940fa.chunk.js",
+    "static/media/biote.png": "/static/media/biote.8fa1ed45d7aeea6e0499.png",
+    "index.html": "/index.html",
+    "main.437d6f85.css.map": "/static/css/main.437d6f85.css.map",
+    "main.700b185c.js.map": "/static/js/main.700b185c.js.map",
+    "453.aea940fa.chunk.js.map": "/static/js/453.aea940fa.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.437d6f85.css",
+    "static/js/main.700b185c.js"
+  ]
+}
